@@ -2,6 +2,9 @@ import { now, profile } from '../content.js';
 
 const portrait = `${import.meta.env.BASE_URL}kithmi-hettiarachchi.jpg`;
 
+// Keep hyphenated words like "real-world" on one line (swaps in a non-breaking hyphen).
+const keepHyphens = (text) => text.replace(/(\w)-(\w)/g, '$1‑$2');
+
 export default function Hero() {
   return (
     <section className="hero wrap" id="top" aria-label="Introduction">
@@ -28,7 +31,8 @@ export default function Hero() {
         </figure>
 
         <div className="hero__text">
-          <p className="hero__lede">{profile.lede}</p>
+          <p className="hero__lede">{keepHyphens(profile.lede)}</p>
+          {profile.intro && <p className="hero__intro">{keepHyphens(profile.intro)}</p>}
 
           <div className="hero__actions">
             <a className="btn" href="#work">

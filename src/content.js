@@ -9,7 +9,10 @@ export const profile = {
   availability: 'Open to internships',
   availabilityDetail:
     'I’m currently looking for internships in software engineering, AI and machine learning.',
-  lede: 'I build full-stack software with machine learning at its core, from a retrieval-grounded legal assistant to a study of why two songs feel alike.',
+  // lede: the large opening line under your name. intro: the smaller paragraph below it.
+  lede: 'I’m pursuing two degrees simultaneously in Software Engineering and Information Systems.',
+  intro:
+    'One gives me the technical foundation to design and build software, while the other helps me understand how businesses and organisations use technology to solve real-world problems. I bring both perspectives into the full-stack applications and AI-powered projects I work on, combining technical development with a focus on practical solutions.',
 
   // Shown in the Contact section and header when filled in.
   email: 'kithmi0420@gmail.com',
@@ -223,10 +226,20 @@ export const earlierProjects = [
 ];
 
 export const toolkit = [
-  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'SQL', 'C', 'Ruby'] },
+  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'SQL', 'C'] },
   {
     group: 'Web & APIs',
     items: ['React', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Socket.io', 'REST APIs', 'Tailwind CSS', 'HTML & CSS'],
+  },
+  {
+    group: 'Engineering practices',
+    items: [
+      'Object-oriented programming',
+      'Data structures & algorithms',
+      'RESTful architecture',
+      'Agile/Scrum',
+      'CI/CD',
+    ],
   },
   {
     group: 'Machine learning',
@@ -265,7 +278,7 @@ export const toolkit = [
   },
   {
     group: 'Tools & cloud',
-    items: ['Git & GitHub', 'Docker', 'AWS (basics)', 'Vercel', 'Firebase', 'Jupyter', 'Google Colab', 'CI/CD'],
+    items: ['Git & GitHub', 'Docker', 'AWS (basics)', 'Vercel', 'Firebase', 'Jupyter', 'Google Colab'],
   },
   {
     group: 'Research methods',
