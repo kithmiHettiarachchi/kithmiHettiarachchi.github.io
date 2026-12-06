@@ -5,7 +5,7 @@ export const profile = {
   firstName: 'Kithmi',
   lastName: 'Hettiarachchi',
   focus: 'Software engineering · Machine learning',
-  location: 'Matara, Sri Lanka · GMT+5:30',
+  location: 'Colombo, Sri Lanka · GMT+5:30',
   availability: 'Open to internships',
   availabilityDetail:
     'I’m currently looking for internships in software engineering, AI and machine learning.',
